@@ -1,0 +1,148 @@
+/* ============================= */
+/* ====== TABLET (992px) ======= */
+/* ============================= */
+
+@media (max-width: 992px) {
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .contact-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+}
+
+
+/* ============================= */
+/* ====== MOBILE (768px) ======= */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+    /* NAVIGATION */
+
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        background: #111;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        transition: 0.3s ease;
+    }
+
+    .nav-links.active {
+        left: 0;
+    }
+
+    .nav-links li {
+        margin: 15px 0;
+    }
+
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+    }
+
+    .hamburger span {
+        height: 3px;
+        width: 25px;
+        background: white;
+        margin: 4px 0;
+        transition: 0.3s;
+    }
+
+    /* HERO */
+
+    .hero {
+        padding-top: 120px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+        line-height: 1.4;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .hero p {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cta-buttons .btn {
+        width: 100%;
+    }
+
+    .social-icons {
+        margin-top: 20px;
+    }
+
+    /* CONTACT */
+
+    .contact-content {
+        flex-direction: column;
+    }
+
+    .contact-info {
+        text-align: center;
+    }
+
+    .contact-item {
+        justify-content: center;
+    }
+
+    .contact-form form {
+        width: 100%;
+    }
+
+}
+
+
+/* ============================= */
+/* ===== SMALL PHONES (480px) == */
+/* ============================= */
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 22px;
+    }
+
+    .hero h2 {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .btn {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+}
